@@ -8,7 +8,7 @@ An MCP server that connects AI assistants (Cursor, Claude Desktop, etc.) to your
 
 ### From GitHub Releases (recommended)
 
-1. Download `vanta-mcp-server.zip` from [Releases](https://github.com/RiskResponse/vanta-mcp-server/releases)
+1. Download `vanta-mcp-server.zip` from [Releases](https://github.com/Agentic-Studio-Labs/vanta-mcp-server/releases)
 2. Unzip to a location on your machine (e.g., `~/vanta-mcp-server`)
 3. Run the setup script:
    ```bash
